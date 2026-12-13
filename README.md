@@ -1,31 +1,23 @@
-# Hi, I'm Klara 👋
+# Hi, I'm Klara
 
-🎓 Computer Science Student
-💻 Interested in Software Development & Web Development
+Computer Science student, focused on web and software development.
 
-### About Me
+## Projects
 
-I'm a Computer Science student building my skills through university projects and personal practice projects.
+### [CityEye](https://github.com/stefanovaklara/City-Eye)
+A civic reporting platform where people report local problems like potholes and
+broken streetlights, follow their progress, and discuss them with neighbors.
+Built with Next.js and Supabase, with a live map, user accounts, admin
+moderation, bilingual MK/EN and an installable mobile app.
+Live at [cityeye-mk.vercel.app](https://cityeye-mk.vercel.app)
 
-I'm currently learning and working with:
-* C++
-* Java
-* JavaScript
-* React
-* HTML & CSS
-* Git & GitHub
+### [Salvatore](https://github.com/stefanovaklara/salvatore-restaurant-website)
+A restaurant website in React, with a responsive layout, multiple languages
+and theme switching.
 
-### Projects
+### [Personal Book Website](https://github.com/stefanovaklara/personal-book-website)
+A small site built with HTML and CSS.
 
-🍽️ **Salvatore — Restaurant Website**
-A React-based frontend practice project focused on responsive design, multilingual support, and theme switching.
+## Tools
 
-📚 **Personal Book Website**
-A simple web development practice project built with HTML and CSS.
-
-🏙️ **CityEye — Civic Reporting Platform** A full-stack Next.js and Supabase web app where citizens report local problems like potholes and broken streetlights, follow their progress, and discuss issues with neighbors. Includes a live map, user accounts, admin moderation, bilingual support (MK/EN), and an installable mobile app (PWA).
-
-### Currently
-
-🌱 Improving my frontend and software development skills
-🛠️ Building projects and learning through practice
+C++, Java, JavaScript, React, Next.js, HTML and CSS, Git.
